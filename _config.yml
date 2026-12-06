@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Qi Wang (Austin)"
-description              : "M.S. student at the Southern University of Science and Technology (SUSTech), researching tabular foundation models and agent decision making."
+description              : "M.S. student at SUSTech, researching tabular foundation models and agent decision making."
 url                      : "https://austin-qw.github.io"
 baseurl                  : "/austin-qw"
 repository               : "Austin-QW/austin-qw"
@@ -26,7 +26,7 @@ author:
   avatar           : "images/qi-wang.png"
   bio              : "M.S. Student"
   location         : "Shenzhen, China"
-  employer         : "Southern University of Science and Technology (SUSTech)"
+  employer         : "SUSTech"
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=YzJUSFYAAAAJ&hl=en"
   email            : "hanchen.wq@gmail.com"
