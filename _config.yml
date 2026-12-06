@@ -9,8 +9,8 @@
 title                    : "Qi Wang (Austin)"
 description              : "Qi Wang (Austin), a master's student at SUSTech. Research interests include tabular foundation models, agent decision making, and large language models."
 url                      : "https://austin-qw.github.io"
-baseurl                  : "/austin-qw"
-repository               : "Austin-QW/austin-qw"
+baseurl                  : ""
+repository               : "Austin-QW/austin-qw.github.io"
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/

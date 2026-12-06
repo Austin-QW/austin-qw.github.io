@@ -1,11 +1,11 @@
 {
     "name": "Qi Wang's Academic Homepage",
     "short_name": "Qi Wang",
-    "start_url": "/austin-qw/",
-    "scope": "/austin-qw/",
+    "start_url": "/",
+    "scope": "/",
     "icons": [
        {
-          "src": "/austin-qw/images/favicon.svg",
+          "src": "/images/favicon.svg",
           "sizes": "any",
           "type": "image/svg+xml",
           "purpose": "any maskable"

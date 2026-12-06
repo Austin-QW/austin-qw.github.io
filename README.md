@@ -1,6 +1,6 @@
 # Qi Wang's Academic Homepage
 
-This site uses the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) Jekyll template and is published at <https://austin-qw.github.io/austin-qw/>.
+This site uses the [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) Jekyll template and is published at <https://austin-qw.github.io/>.
 
 ## Local preview
 
@@ -11,7 +11,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Open <http://127.0.0.1:4000/austin-qw/>. Update the homepage content in `_pages/about.md` and profile settings in `_config.yml`.
+Open <http://127.0.0.1:4000/>. Update the homepage content in `_pages/about.md` and profile settings in `_config.yml`.
 
 ## Attribution
 
