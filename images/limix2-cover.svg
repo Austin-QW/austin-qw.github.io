@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">LimiX-2 structured data illustration</title>
+  <desc id="desc">A structured data table connected to a causal graph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef6f7"/>
+      <stop offset="1" stop-color="#dce8f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="18" fill="url(#bg)"/>
+  <text x="40" y="58" fill="#173b53" font-family="Arial, sans-serif" font-size="27" font-weight="700">LimiX-2</text>
+  <text x="40" y="84" fill="#527084" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">STRUCTURED DATA INTELLIGENCE</text>
+  <g transform="translate(42 122)">
+    <rect width="235" height="172" rx="12" fill="#fff" stroke="#b7cbd7" stroke-width="2"/>
+    <path d="M0 43h235M0 86h235M0 129h235M78 0v172M156 0v172" stroke="#c6d7e0" stroke-width="2"/>
+    <rect x="4" y="4" width="70" height="35" rx="5" fill="#b6d9df"/>
+    <rect x="82" y="47" width="70" height="35" rx="5" fill="#d4e5ee"/>
+    <rect x="160" y="90" width="70" height="35" rx="5" fill="#b6d9df"/>
+    <circle cx="39" cy="64" r="7" fill="#34798a"/>
+    <circle cx="117" cy="107" r="7" fill="#34798a"/>
+    <circle cx="195" cy="150" r="7" fill="#34798a"/>
+  </g>
+  <g fill="none" stroke="#34798a" stroke-width="4" stroke-linecap="round">
+    <path d="M324 185 400 150"/><path d="m394 147 10 2-4 10"/>
+    <path d="M324 210 400 245"/><path d="m393 241 11 4-10 7"/>
+    <path d="M428 155 500 195"/><path d="m492 190 9 5-10 4"/>
+    <path d="M428 240 500 202"/><path d="m492 201 9-1-4 9"/>
+  </g>
+  <g fill="#fff" stroke="#34798a" stroke-width="4">
+    <circle cx="315" cy="197" r="19"/><circle cx="416" cy="146" r="19"/>
+    <circle cx="416" cy="249" r="19"/><circle cx="514" cy="198" r="19"/>
+  </g>
+  <g fill="#34798a"><circle cx="315" cy="197" r="6"/><circle cx="416" cy="146" r="6"/><circle cx="416" cy="249" r="6"/><circle cx="514" cy="198" r="6"/></g>
+  <text x="320" y="320" fill="#527084" font-family="Arial, sans-serif" font-size="14">Contextual mechanisms · causal structure</text>
+</svg>
