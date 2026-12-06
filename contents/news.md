@@ -1,0 +1,2 @@
+- 2026.11: Our technical report [“Decoupled Predictive Decision Making: A Shared Conditional Predictor for Agents”](https://arxiv.org/abs/2611.02075) is available on arXiv.
+- 2026.09: Our technical report [“LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence”](https://arxiv.org/abs/2609.17488) is available on arXiv.
