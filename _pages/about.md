@@ -1,13 +1,13 @@
 ---
 permalink: /
 title: ""
-excerpt: "Qi Wang (Austin), M.S. student at SUSTech, researching tabular foundation models and agent decision making."
+excerpt: "Qi Wang (Austin), a master's student at SUSTech. Research interests include tabular foundation models, agent decision making, and large language models."
 author_profile: true
 ---
 
 <span class='anchor' id='about-me'></span>
 
-I am **Qi Wang (Austin)**, a master's student at [SUSTech](https://www.sustech.edu.cn/). I received my B.S. in Mathematics and Applied Mathematics from Shenzhen University in 2025. My research interests include tabular foundation models, agent decision making, large language models, multimodal learning, and embodied AI.
+I am **Qi Wang (Austin)**, a master’s student at [SUSTech](https://www.sustech.edu.cn/). I received my B.S. in Mathematics and Applied Mathematics from Shenzhen University in 2025. My research interests include tabular foundation models, agent decision making, and large language models.
 
 # 🔥 News
 
@@ -16,7 +16,7 @@ I am **Qi Wang (Austin)**, a master's student at [SUSTech](https://www.sustech.e
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report · 2026</div><img src='images/limix2-figure1.png' alt="Figure 1 from LimiX-2: performance across TabArena, TALENT, and BCCO" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report · 2026</div><img src='images/limix2-figure2.png' alt="Figure 2 from LimiX-2: overall structure of the model" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence](https://arxiv.org/abs/2609.17488)
@@ -64,5 +64,3 @@ Lang Mo, Xingxuan Zhang, **Qi Wang**, Mingchao Hao, Hao Yuan, Chunjing Gan, Wang
 # 💻 Selected Project
 
 - **IP Flow** · [Visit IP Flow](https://ipflows.cc/). An AI-powered personal IP content production tool.
-
-See my [Google Scholar profile](https://scholar.google.com/citations?user=YzJUSFYAAAAJ&hl=en) for citation information.
