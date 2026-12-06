@@ -16,7 +16,7 @@ I am **Qi Wang (Austin)**, a master’s student at [SUSTech](https://www.sustech
 
 # 📝 Publications
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report · 2026</div><img src='images/limix2-figure2.png' alt="Figure 2 from LimiX-2: overall structure of the model" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report · 2026</div><img class='limix2-figure' src='images/limix2-figure2.png' alt="Figure 2 from LimiX-2: overall structure of the model" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence](https://arxiv.org/abs/2609.17488)
