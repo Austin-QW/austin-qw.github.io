@@ -7,7 +7,7 @@ author_profile: true
 
 <span class='anchor' id='about-me'></span>
 
-I am **Qi Wang (Austin)**, a master’s student at [SUSTech](https://www.sustech.edu.cn/). I received my B.S. in Mathematics and Applied Mathematics from Shenzhen University in 2025. My research interests include tabular foundation models, agent decision making, and large language models.
+I am **Qi Wang (Austin)**, a master’s student at [Southern University of Science and Technology (SUSTech)](https://www.sustech.edu.cn/). I received my B.S. in Mathematics and Applied Mathematics from Shenzhen University in 2025. My research interests include tabular foundation models, agent decision making, and large language models.
 
 # 📖 Education
 
