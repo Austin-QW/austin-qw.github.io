@@ -9,6 +9,13 @@ author_profile: true
 
 I am **Qi Wang (Austin)**, a master’s student at [SUSTech](https://www.sustech.edu.cn/). I received my B.S. in Mathematics and Applied Mathematics from Shenzhen University in 2025. My research interests include tabular foundation models, agent decision making, and large language models.
 
+# 📖 Education
+
+- *Current*: M.S. student in Computer Science and Technology, SUSTech, China.
+- *2021–2025*: B.S. in Mathematics and Applied Mathematics, Shenzhen University, China.
+- *2023–2024*: Exchange student, King's University College at Western University, Canada.
+- *July 2022*: Summer School, Peking University, China.
+
 # 🔥 News
 
 - *2026.11*: Our technical report [“Decoupled Predictive Decision Making: A Shared Conditional Predictor for Agents”](https://arxiv.org/abs/2611.02075) is available on arXiv.
@@ -53,13 +60,6 @@ Lang Mo, Xingxuan Zhang, **Qi Wang**, Mingchao Hao, Hao Yuan, Chunjing Gan, Wang
 - Second Prize, National Undergraduate Mathematical Modeling Competition, 2022.
 - Second Prize, FLTRP·ETIC Cup English Reading Contest, 2022.
 - Full-tuition Scholarship for SZU Outstanding & Innovative Talents, 2021.
-
-# 📖 Education
-
-- *Current*: M.S. student, SUSTech, China.
-- *2021–2025*: B.S. in Mathematics and Applied Mathematics, Shenzhen University, China.
-- *2023–2024*: Exchange student, King's University College at Western University, Canada.
-- *July 2022*: Summer School, Peking University, China.
 
 # 💻 Selected Project
 
